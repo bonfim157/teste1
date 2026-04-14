@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Balança Dinâmica de Projetos</title>
+    <meta name="description" content="Descubra a melhor linguagem de programação para o seu projeto com nossa balança dinâmica.">
+    <!-- Google Fonts: Poppins for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Esquerda: Controles -->
+        <aside class="controls-panel glass-panel">
+            <header>
+                <h1>Máquina de <span>Linguagens</span></h1>
+                <p>Ajuste os parâmetros abaixo para descobrir a linguagem ideal para o seu desafio.</p>
+            </header>
+
+            <div class="sliders-container">
+                <!-- Controle 1: Objetivo Principal -->
+                <div class="slider-group">
+                    <label for="foco">Foco Principal</label>
+                    <div class="slider-labels">
+                        <span>Web</span>
+                        <span>Mobile</span>
+                        <span>Jogos</span>
+                        <span>I.A.</span>
+                    </div>
+                    <input type="range" id="foco" name="foco" min="0" max="100" value="50" class="futuristic-slider">
+                </div>
+
+                <!-- Controle 2: Dificuldade -->
+                <div class="slider-group">
+                    <label for="dificuldade">Dificuldade Esperada</label>
+                    <div class="slider-labels">
+                        <span>Fácil</span>
+                        <span>Média</span>
+                        <span>Hardcore</span>
+                    </div>
+                    <input type="range" id="dificuldade" name="dificuldade" min="0" max="100" value="50" class="futuristic-slider">
+                </div>
+
+                <!-- Controle 3: Paciência -->
+                <div class="slider-group">
+                    <label for="paciencia">Nível de Paciência</label>
+                    <div class="slider-labels">
+                        <span>Nenhuma</span>
+                        <span>Alta</span>
+                    </div>
+                    <input type="range" id="paciencia" name="paciencia" min="0" max="100" value="50" class="futuristic-slider">
+                </div>
+            </div>
+        </aside>
+
+        <!-- Direita: Visualização Dinâmica -->
+        <main class="result-panel">
+            <div id="result-display" class="result-content glass-panel">
+                <div class="icon-container" id="icon-container">
+                    <!-- O ícone SVG será injetado via JS -->
+                </div>
+                <h2 id="lang-name">Carregando...</h2>
+                <span class="badge" id="lang-type">Categoria</span>
+                <p id="lang-desc">Ajuste os controles na esquerda para começar a análise.</p>
+            </div>
+            <!-- Efeito de fundo pulsante -->
+            <div class="glow-orb" id="glow-orb"></div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
